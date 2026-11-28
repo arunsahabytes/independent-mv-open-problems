@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "Independent mutual-visibility sets: answers to two problems of Tian, Bujtas and Klavzar, a complexity dichotomy, and strong products: paper and verification code"
+type: software
+authors:
+  - family-names: Saha
+    given-names: Arun
+    orcid: "https://orcid.org/0009-0005-2346-4371"
+repository-code: "https://github.com/arunsahabytes/independent-mv-open-problems"
+license: MIT
+date-released: 2026-11-29
+keywords:
+  - mutual-visibility
+  - independent sets
+  - computational complexity
+  - strong product
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Independent mutual-visibility sets: answers to two problems of Tian, Bujtas and Klavzar, a complexity dichotomy, and strong products"
+  authors:
+    - family-names: Saha
+      given-names: Arun
+      orcid: "https://orcid.org/0009-0005-2346-4371"
+  year: 2026
+  month: 11
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24615576"
+  url: "https://doi.org/10.5281/zenodo.24615576"

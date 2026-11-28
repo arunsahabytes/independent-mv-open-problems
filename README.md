@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24615576.svg)](https://doi.org/10.5281/zenodo.24615576)
+
 # Independent mutual-visibility sets: answers to two problems of Tian, Bujtás and Klavžar
 
 Paper and verification code answering the open problems at the end of Tian, Bujtás and Klavžar, *Independent sets and mutual-visibility sets* ([arXiv:2602.23403](https://arxiv.org/abs/2602.23403)).
@@ -7,7 +9,7 @@ Paper and verification code answering the open problems at the end of Tian, Bujt
 - **Problem 3 (partial answer):** for strong products G ⊠ H, a sharp visibility threshold, a projection lemma, and a full characterization when min{diam G, diam H} ≤ 4.
 - **Complexity:** deciding whether every independent set is a mutual-visibility set is polynomial for diameter at most 5 and co-NP-complete for every fixed diameter d ≥ 6; hardness persists for G ⊠ P₇.
 
-- Paper: [`independent_mv_open_problems.pdf`](independent_mv_open_problems.pdf) (LaTeX source alongside)
+- Paper: [`independent_mv_open_problems.pdf`](independent_mv_open_problems.pdf) (LaTeX source alongside). Preprint on Zenodo: [doi:10.5281/zenodo.24615576](https://doi.org/10.5281/zenodo.24615576)
 - Author: Arun Saha, independent researcher. ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 
 ## Verification code
